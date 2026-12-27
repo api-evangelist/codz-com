@@ -1,4 +1,4 @@
-# Codz Docs
+# Codz
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,153 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Codz Docs is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://codz.com/
+Codz provides a native macOS application that lets developers manage multiple AI coding agents such as Claude and OpenAI Codex side‑by‑side. Users can run agents locally, review Git diffs, and optionally let Pro and Max agents operate in the cloud while the Mac sleeps. The platform includes features like ranking, changelogs, and documentation for agents, aiming to streamline AI‑assisted development workflows.
+
+**Areas:** AI · Development · macOS · Productivity · Coding
+
+## Codz on APIs.io
+
+Everything profiled for Codz is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/codz-com/](https://apis.io/providers/codz-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Codz Account API](https://apis.io/apis/codz-com/codz-com-account-api/) — The Account API from Codz, for account.
+- [Codz Cloud machines API](https://apis.io/apis/codz-com/codz-com-cloud-machines-api/) — The Cloud machines API from Codz, for cloud machines.
+- [Codz Inbox API](https://apis.io/apis/codz-com/codz-com-inbox-api/) — The Inbox API from Codz, for inbox.
+- [Codz Issues API](https://apis.io/apis/codz-com/codz-com-issues-api/) — The Issues API from Codz, for issues.
+- [Codz Namespaces API](https://apis.io/apis/codz-com/codz-com-namespaces-api/) — The Namespaces API from Codz, for namespaces.
+- [Codz Providers API](https://apis.io/apis/codz-com/codz-com-providers-api/) — The Providers API from Codz, for providers.
+- [Codz Repos API](https://apis.io/apis/codz-com/codz-com-repos-api/) — The Repos API from Codz, for repos.
+- [Codz Resolve API](https://apis.io/apis/codz-com/codz-com-resolve-api/) — The Resolve API from Codz, for resolve.
+- [Codz Sandbox API](https://apis.io/apis/codz-com/codz-com-sandbox-api/) — The Sandbox API from Codz, for sandbox.
+- [Codz Session API](https://apis.io/apis/codz-com/codz-com-session-api/) — The Session API from Codz, for session.
+- [Codz Usage API](https://apis.io/apis/codz-com/codz-com-usage-api/) — The Usage API from Codz, for usage.
+- [Codz Webhooks API](https://apis.io/apis/codz-com/codz-com-webhooks-api/) — The Webhooks API from Codz, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Codz Agentic Access](https://apis.io/agentic-access/codz-com/codz-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Candidate](https://apis.io/schemas/codz-com/codz-com-candidate/)
+- [Evidence](https://apis.io/schemas/codz-com/codz-com-evidence/)
+- [PullRequest](https://apis.io/schemas/codz-com/codz-com-pull-request/)
+- [Repository](https://apis.io/schemas/codz-com/codz-com-repository/)
+- [Thread](https://apis.io/schemas/codz-com/codz-com-thread/)
+- [Verification](https://apis.io/schemas/codz-com/codz-com-verification/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Codz Com Context](https://apis.io/jsonld/codz-com/codz-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Codz API Rules](https://apis.io/rules/codz-com/codz-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Codz Authentication](https://apis.io/security/codz-com/codz-com-authentication/)
+- [Codz Domain Security](https://apis.io/security/codz-com/codz-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Codz Plans Pricing](https://apis.io/plans/codz-com/codz-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://codz.com/)
+- [Documentation](https://codz.com/docs)
+- [Getting started](https://codz.com/docs/get-started/quickstart)
+- [API reference](https://codz.com/developers)
+- [Pricing](https://codz.com/pricing)
+- [Support](https://codz.com/support)
+- [Changelog](https://codz.com/changelog)
+- [Terms of service](https://codz.com/terms)
+- [Privacy policy](https://codz.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 61.6** — strong · rubric 0.43.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 65.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 73.7 |
+| Access clarity | 48.5 |
+
+**Agent readiness 60.3** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/codz-com/](https://apis.io/providers/codz-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Codz: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/codz-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
